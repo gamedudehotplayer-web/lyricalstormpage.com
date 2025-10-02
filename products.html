@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Product Page</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+    header, footer {
+      background-color: #333;
+      
+      text-align: center;
+      padding: 25px;
+    }
+
+    header h1{
+      color: #cbe00a;
+      font-size: 26px;
+      text-decoration: underline;
+
+    }
+    main {
+      padding: 20px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 60px;
+    }
+    .product {
+      border: 10px double #cf1111;
+      padding: 20px;
+      text-align: center;
+      background: #9483d3;
+    }
+    .product img {
+      max-width: 100%;
+      height: auto;
+    }
+    .product h2 {
+      margin: 10px 0;
+      font-size: 18px;
+      color: #eedf0c;
+    }
+    @media (max-width: 768px) {
+      .grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    @media (max-width: 500px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My Product Page</h1>
+  </header>
+
+  <main>
+    <div class="grid">
+      <div class="product">
+        <img src="product1.jpg" width="50px" height="50px"alt="Product 2" alt="Product 1">
+        <embed src="movie.mp4" width="320" height="240" />
+        <h1>Product 1</h1>
+        <p>Short description here</p>
+      </div>
+      <div class="product">
+        <img src="product2.jpg"  width="50px" height="50px"alt="Product 2">
+        <embed src="movie.mp4" width="320" height="240" />
+        <h2>Product 2</h2>
+        <p>Short description here</p>
+      </div>
+      <div class="product">
+        <img src="product3.jpg"  width="50px" height="50px"alt="Product 3">
+        <embed src="cr.mp4" width="320" height="240" />
+        <h2>Product 3</h2>
+        <p>Short description here</p>
+      </div>
+      <div class="product">
+        <img src="product4.jpg" width="50px" height="50px"alt="Product 4">
+        <h2>Product 4</h2>
+        <p>Short description here</p>
+      </div>
+      <div class="product">
+        <img src="product5.jpg" width= "50px" height="50px" alt="Product 5">
+        <h2>Product 5</h2>
+        <p>Short description here</p>
+      </div>
+      <div class="product">
+        <img src="product6.jpg"  width="50px" height="50px" alt="Product 6">
+        <h2>Product 6</h2>
+        <p>Short description here</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 My Shop</p>
+  </footer>
+</body>
+</html>
